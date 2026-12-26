@@ -1,0 +1,75 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/data/diagnostics/
+*login*.txt
+final_assistant_eval_login.json
+synthetic_login.txt
+owner_*approval*.json
+supabase/.temp/
+supabase/.branches/
+
+# Data, artifacts and diagnostics (never commit)
+/data/
+*.parquet
+*.duckdb
+*.sqlite
+*.sqlite3
+*.db
+*.osm.pbf
+*.xml.bz2
+*.npy
+*.faiss
+evaluation/**/results/
+evaluation/**/runs/
+evaluation/**/artifacts*/
+evaluation/final_assistant/FINAL_ASSISTANT_EVALUATION_RESULTS.jsonl
+evaluation/final_assistant/runs/
+evaluation/final_assistant/preflight_result.json
+agent_traces*.jsonl
+demo_ledger.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend_web/dist/
+frontend_web/.generated/
+frontend_web/test-results/
+frontend_web/playwright-report/
+frontend_web/qa/
+*.tsbuildinfo
+npm-debug.log*
+
+# Editors, OS, notebooks
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Local-only agent instructions and reports
+CLAUDE.md
+.claude/
+
+# Internal preparation material (reports, candidate licence text, scratch) - never publish
+_preparation/
+PORTFOLIO_PREPARATION_REPORT*.md
+LICENSE_CANDIDATE*
+*.orig
+*.rej
+*.bak
+*.tmp
+*.log

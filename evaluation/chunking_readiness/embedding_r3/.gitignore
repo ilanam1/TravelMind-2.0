@@ -1,0 +1,5 @@
+/assets/
+/results/vectors/
+/results/chunks/
+/results/hosted-budget.sqlite*
+/results/execution-lock.sqlite*

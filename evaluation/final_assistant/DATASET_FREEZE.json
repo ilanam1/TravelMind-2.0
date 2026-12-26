@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-12-22T13:12:20.421472+00:00",
+  "dataset_version": 2,
+  "dataset_sha256": "21d65fad0fb45602fb3d9a61fb1730bb607a7ba9476fb310c32425b9d16298d3",
+  "v1_dataset_sha256": "d207359a852bb22a28ebda626578c0a2dbd6485dede059f9d3f90330601b2120",
+  "fixture_manifest": "runs/final-eval-20261222T125139Z/fixture_manifest.json",
+  "fixture_manifest_sha256": "62cdf1166397e8e75bdb5cf3124e729041f5d6ef713ac0dc1bcc96ca4f01f248"
+}

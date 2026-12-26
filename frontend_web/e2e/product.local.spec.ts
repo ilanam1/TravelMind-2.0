@@ -1,0 +1,82 @@
+import { expect, test } from '@playwright/test'
+import { chooseParis, localPassword, readResponse, register, runId } from './stage611e-helpers'
+import type { Contracts } from './stage611e-helpers'
+
+test('dated trip onboarding, durable manual edits, revised smart proposal and approval', async ({ page }, info) => {
+  test.setTimeout(180_000)
+  page.setDefaultTimeout(20_000)
+  const marker = runId()
+  const title = 'Paris planning QA ' + marker
+  const email = 'tm612-product-' + marker + '@example.test'
+  const password = localPassword()
+  await register(page, email, password)
+  await page.getByRole('link', { name: 'Create trip' }).click()
+  await page.getByLabel('Trip name').fill(title)
+  await chooseParis(page)
+  await page.getByRole('button', { name: 'Create trip' }).click()
+  await page.getByLabel('Nature', { exact: true }).selectOption('0')
+  const preferences = readResponse<Contracts['StoredTripPreferences']>(page, '/preferences', 'PATCH')
+  await page.getByRole('button', { name: 'Continue', exact: true }).click()
+  expect(await preferences).toMatchObject({ onboarding_complete: true, interests: { nature: 0 } })
+  const overview = page.url().replace(/\/onboarding$/, '')
+  await page.getByRole('link', { name: 'Plan it myself' }).click()
+  await page.getByLabel('Start date', { exact: true }).fill('2027-05-08')
+  await page.getByLabel('End date', { exact: true }).fill('2027-05-09')
+  await page.getByRole('button', { name: 'Save dates' }).click()
+  await expect(page.getByRole('heading', { name: /Day 2 ·/ })).toBeVisible()
+
+  const dayOne = page.locator('.saved-day').filter({ has: page.getByRole('heading', { name: /Day 1 ·/ }) })
+  const dayTwo = page.locator('.saved-day').filter({ has: page.getByRole('heading', { name: /Day 2 ·/ }) })
+  const names = ['Shakespeare and Co.', 'Marché aux fleurs Reine-Elizabeth-II'] as const
+  for (const name of names) {
+    await page.getByRole('textbox', { name: 'Attraction name' }).fill(name)
+    await page.getByRole('button', { name: 'Search attractions' }).click()
+    await page.getByRole('button', { name: 'Add ' + name, exact: true }).click()
+    await expect(dayOne.getByText(name, { exact: true })).toBeVisible()
+  }
+  await dayOne.getByRole('listitem').filter({ hasText: names[1] }).getByRole('button', { name: 'Move up' }).click()
+  await expect(dayOne.locator('strong').first()).toHaveText(names[1])
+  await dayOne.getByLabel('Move ' + names[0] + ' to another day').selectOption('2027-05-09')
+  await expect(dayTwo.getByText(names[0], { exact: true })).toBeVisible()
+  await dayOne.getByRole('listitem').filter({ hasText: names[1] }).getByRole('button', { name: 'Remove' }).click()
+  await expect(dayOne.getByText('No attractions saved.')).toBeVisible()
+  const restored = readResponse<Contracts['DraftLayout']>(page, '/itinerary/draft')
+  await page.goto(overview + '/manual')
+  await page.getByLabel('Email address').fill(email)
+  await page.getByLabel('Password', { exact: true }).fill(password)
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click()
+  await expect(dayTwo.getByText(names[0], { exact: true })).toBeVisible()
+  expect((await restored).items[0]?.catalog_id).toMatch(/^(osm:|wv:)/)
+  await page.screenshot({ path: info.outputPath('manual-desktop.png'), fullPage: true })
+
+  await page.getByRole('link', { name: 'Smart AI Planning' }).click()
+  await page.getByRole('checkbox', { name: /^Must visit:/ }).first().check()
+  const generated = readResponse<Contracts['ProposalResponse']>(page, '/planning/proposals', 'POST')
+  await page.getByRole('button', { name: 'Generate itinerary', exact: true }).click()
+  const first = await generated
+  expect(first.proposal.schedules.map(day => day.date)).toEqual(['2027-05-08', '2027-05-09'])
+  expect(first.proposal.selected.filter(place => /^Notre[- ]Dame(?: de Paris| Cathedral)?$/i.test(place.name)).length)
+    .toBeLessThanOrEqual(1)
+  expect(first.proposal.mandatory_satisfied).toHaveLength(1)
+  expect(first.proposal.checks.some(check => check.status === 'violated')).toBe(false)
+  await page.getByText('Daily hours, pace and transport', { exact: true }).click()
+  await page.getByLabel('Daily end', { exact: true }).fill('16:45')
+  await expect(page.getByRole('button', { name: 'Review approval' })).toHaveCount(0)
+  const revised = readResponse<Contracts['ProposalResponse']>(page, '/planning/proposals', 'POST')
+  await page.getByRole('button', { name: 'Generate revised proposal' }).click()
+  const next = await revised
+  expect(next.approvable).toBe(true)
+  expect(next.proposal.input_sha256).not.toBe(first.proposal.input_sha256)
+  await page.getByRole('button', { name: 'Review approval' }).click()
+  const dialog = page.getByRole('dialog', { name: 'Approve this itinerary?' })
+  if (next.acknowledgment_required) await dialog.getByRole('checkbox').check()
+  const receipt = readResponse<Contracts['ApprovalResponse']>(page, '/approve', 'POST')
+  await dialog.getByRole('button', { name: 'Approve and save' }).click()
+  const { version } = await receipt
+  expect(version.is_current).toBe(true)
+  await page.getByRole('link', { name: 'View saved itinerary' }).click()
+  await expect(page.getByText('Current approved itinerary', { exact: true })).toBeVisible()
+  await page.setViewportSize({ width: 390, height: 844 })
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await page.screenshot({ path: info.outputPath('approved-mobile.png'), fullPage: true })
+})

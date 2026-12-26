@@ -1,0 +1,3 @@
+-r requirements.txt
+-r evaluation/corpus_pilot/requirements.txt
+pytest>=8,<10

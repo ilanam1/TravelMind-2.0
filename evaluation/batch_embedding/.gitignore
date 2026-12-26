@@ -1,0 +1,4 @@
+/readiness_v1/jobs/
+/readiness_v1/*approval.json
+/.plan-*/
+/full_readiness_v2/full_approval.json

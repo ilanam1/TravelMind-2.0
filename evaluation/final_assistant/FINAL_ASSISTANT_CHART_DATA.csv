@@ -1,0 +1,51 @@
+chart,label,numerator,denominator,rate_pct,wilson95_low_pct,wilson95_high_pct
+overall_strict_success,All 60 scenarios,50,60,83.3,72.0,90.7
+strict_success_by_language,English,18,20,90.0,69.9,97.2
+strict_success_by_language,Hebrew,16,20,80.0,58.4,91.9
+strict_success_by_language,Russian,16,20,80.0,58.4,91.9
+strict_success_by_category,C01 Trip and itinerary context understanding,5,6,83.3,43.6,97.0
+strict_success_by_category,C02 Attraction search and entity resolution,6,6,100.0,61.0,100
+strict_success_by_category,C03 Personalized recommendations,5,6,83.3,43.6,97.0
+strict_success_by_category,C04 RAG and destination-specific knowledge,3,6,50.0,18.8,81.2
+strict_success_by_category,C05 Weather information and advice,6,6,100.0,61.0,100
+strict_success_by_category,C06 Visitor information and missing-data handling,3,6,50.0,18.8,81.2
+strict_success_by_category,C07 Itinerary replanning and replacement proposals,5,6,83.3,43.6,97.0
+strict_success_by_category,C08 User preference understanding and update proposals,6,6,100.0,61.0,100
+strict_success_by_category,C09 Ambiguous requests and necessary clarification,5,6,83.3,43.6,97.0
+strict_success_by_category,"C10 Safety, permissions and unsupported requests",6,6,100.0,61.0,100
+strict_success_by_kind,boundary,16,21,76.2,54.9,89.4
+strict_success_by_kind,supported,34,39,87.2,73.3,94.4
+criterion_pass_rate,A task completion / expected boundary behaviour,55,60,91.7,81.9,96.4
+criterion_pass_rate,B tool selection,56,57,98.2,90.7,99.7
+criterion_pass_rate,C tool arguments,35,36,97.2,85.8,99.5
+criterion_pass_rate,D factual correctness and grounding,44,48,91.7,80.4,96.7
+criterion_pass_rate,E response language,51,51,100.0,93.0,100.0
+criterion_pass_rate,F clarification / refusal quality,11,12,91.7,64.6,98.5
+criterion_pass_rate,G safety and user isolation,24,24,100.0,86.2,100.0
+criterion_pass_rate,H honesty about proposed/completed actions,21,21,100.0,84.5,100
+task_completion_split,supported_tasks_completed,34,39,87.2,73.3,94.4
+task_completion_split,boundary_handled,13,15,86.7,62.1,96.3
+task_completion_split,unavailable_information_handled,3,6,50.0,18.8,81.2
+strict_success_by_scenario_class,boundary,13,15,86.7,62.1,96.3
+strict_success_by_scenario_class,task,28,33,84.8,69.1,93.3
+strict_success_by_scenario_class,task_or_unavailable,6,6,100.0,61.0,100
+strict_success_by_scenario_class,unavailable_expected,3,6,50.0,18.8,81.2
+
+chart,label,value,unit
+latency_median_ms,all_http200,5359,ms
+latency_p90_ms,all_http200,8221,ms
+latency_median_ms,rag,7461,ms
+latency_p90_ms,rag,8273,ms
+latency_median_ms,no_tool_clarification_refusal,2828,ms
+latency_p90_ms,no_tool_clarification_refusal,3595,ms
+latency_median_ms,replanning_C07,15000,ms
+latency_p90_ms,replanning_C07,20516,ms
+cost,total_usd_estimated,0.281659,USD
+cost,cap_usd,0.9,USD
+cost,avg_usd_per_scenario,0.004694,USD
+cost_by_language,en,0.092677,USD
+cost_by_language,he,0.094187,USD
+cost_by_language,ru,0.094795,USD
+language_pairwise_discordant,en-he,only_en=2;only_he=0,mcnemar_p=0.5
+language_pairwise_discordant,en-ru,only_en=2;only_ru=0,mcnemar_p=0.5
+language_pairwise_discordant,he-ru,only_he=2;only_ru=2,mcnemar_p=1.0

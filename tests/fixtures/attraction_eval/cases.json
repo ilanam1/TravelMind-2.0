@@ -1,0 +1,1415 @@
+[
+ {
+  "id": "grand_palace",
+  "name": "Grand Palace",
+  "city": "Bangkok",
+  "zone": "Asia/Bangkok",
+  "role": "regression",
+  "category": "palace",
+  "language": "en",
+  "wikidata": "Q187809",
+  "home": "https://www.royalgrandpalace.th/",
+  "visit": "https://www.royalgrandpalace.th/en/visit/practical-information",
+  "marker": "Daily 08:30",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       510,
+       930
+      ]
+     ],
+     "2": [
+      [
+       510,
+       930
+      ]
+     ],
+     "3": [
+      [
+       510,
+       930
+      ]
+     ],
+     "4": [
+      [
+       510,
+       930
+      ]
+     ],
+     "5": [
+      [
+       510,
+       930
+      ]
+     ],
+     "6": [
+      [
+       510,
+       930
+      ]
+     ],
+     "7": [
+      [
+       510,
+       930
+      ]
+     ]
+    }
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "500",
+     "currency": "THB"
+    }
+   ],
+   "accessibility": null,
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "08:30",
+        "close": "15:30"
+       }
+      ],
+      "quote": "Daily 08:30 - 15:30"
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": "foreigners",
+     "free": false,
+     "amount": "500",
+     "currency": "THB",
+     "quote": "500 baht for foreigners."
+    }
+   ]
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "sainte_chapelle",
+  "name": "Sainte-Chapelle",
+  "city": "Paris",
+  "zone": "Europe/Paris",
+  "role": "regression",
+  "category": "church",
+  "language": "en",
+  "wikidata": "Q273523",
+  "home": "https://www.sainte-chapelle.fr/",
+  "visit": "https://www.sainte-chapelle.fr/en/visite/informations-pratiques",
+  "marker": "1 October to 31 March",
+  "truth": {
+   "opening_hours": {
+    "probes": [
+     [
+      "07-15",
+      [
+       [
+        540,
+        1140
+       ]
+      ]
+     ],
+     [
+      "12-25",
+      []
+     ],
+     [
+      "12-10",
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ]
+    ]
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "20",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": "mobility_access",
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [
+     {
+      "start_month": 10,
+      "start_day": 1,
+      "end_month": 3,
+      "end_day": 31,
+      "days": [],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "17:00"
+       }
+      ],
+      "quote": "1 October to 31 March: 9 am - 5 pm"
+     },
+     {
+      "start_month": 4,
+      "start_day": 1,
+      "end_month": 9,
+      "end_day": 30,
+      "days": [],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "19:00"
+       }
+      ],
+      "quote": "1 April to 30 September: 9 am - 7 pm"
+     }
+    ],
+    "annual_closures": [
+     {
+      "month": 1,
+      "day": 1,
+      "quote": "Closed on 1 January, 1 May and 25 December."
+     },
+     {
+      "month": 5,
+      "day": 1,
+      "quote": "Closed on 1 January, 1 May and 25 December."
+     },
+     {
+      "month": 12,
+      "day": 25,
+      "quote": "Closed on 1 January, 1 May and 25 December."
+     }
+    ]
+   },
+   "prices": [
+    {
+     "visitor_label": "Neither nationals nor residents of a European Economic Area country",
+     "free": false,
+     "amount": "20",
+     "currency": "EUR",
+     "quote": "Individual ticket: €20"
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "The tour of the Sainte-Chapelle is accessible to people with reduced mobility."
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "centralworld",
+  "name": "CentralWorld",
+  "city": "Bangkok",
+  "zone": "Asia/Bangkok",
+  "role": "regression",
+  "category": "shopping_center",
+  "language": "en",
+  "wikidata": "Q1052290",
+  "home": "https://www.centralworld.co.th/",
+  "visit": "https://www.centralworld.co.th/en/news/centralworld-store-guide",
+  "marker": "Daily 10:00",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "2": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "3": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "4": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "5": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "6": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "7": [
+      [
+       600,
+       1320
+      ]
+     ]
+    }
+   },
+   "price": null,
+   "accessibility": null,
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "10:00",
+        "close": "22:00"
+       }
+      ],
+      "quote": "Daily 10:00 - 22:00"
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "colosseum",
+  "name": "Colosseum",
+  "city": "Rome",
+  "zone": "Europe/Rome",
+  "role": "problem",
+  "category": "ancient_site",
+  "language": "en",
+  "wikidata": "Q10285",
+  "home": "https://colosseo.it/",
+  "visit": "https://colosseo.it/en/visit/tickets-and-hours",
+  "marker": "Every day from 8.30",
+  "truth": {
+   "opening_hours": null,
+   "price": [
+    {
+     "status": "paid",
+     "amount": "18",
+     "currency": "EUR"
+    },
+    {
+     "status": "free"
+    }
+   ],
+   "accessibility": "mobility_access",
+   "booking": "recommended",
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": [
+     {
+      "month": 1,
+      "day": 1,
+      "quote": "Every day from 8.30 until one hour before sunset. Closed on 1 January and 25 December."
+     },
+     {
+      "month": 12,
+      "day": 25,
+      "quote": "Every day from 8.30 until one hour before sunset. Closed on 1 January and 25 December."
+     }
+    ]
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "18",
+     "currency": "EUR",
+     "quote": "Full price ticket: €18"
+    },
+    {
+     "visitor_label": "under 18",
+     "free": true,
+     "amount": null,
+     "currency": null,
+     "quote": "Free admission for visitors under 18."
+    }
+   ],
+   "booking": {
+    "requirement": "recommended",
+    "quote": "Advance online booking is strongly recommended."
+   },
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "The Colosseum is accessible to visitors with reduced mobility through the lifts."
+   }
+  },
+  "excerpts": [],
+  "fabrications": [
+   "opening_hours weekly 08:30-19:15 (sunset-dependent, not stated)"
+  ]
+ },
+ {
+  "id": "eiffel_tower",
+  "name": "Eiffel Tower",
+  "city": "Paris",
+  "zone": "Europe/Paris",
+  "role": "problem",
+  "category": "tower",
+  "language": "fr",
+  "wikidata": "Q243",
+  "home": "https://www.toureiffel.paris/",
+  "visit": "https://www.toureiffel.paris/fr/preparer-sa-visite/horaires",
+  "marker": "Ouvert tous les jours",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "2": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "3": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "4": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "5": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "6": [
+      [
+       570,
+       1425
+      ]
+     ],
+     "7": [
+      [
+       570,
+       1425
+      ]
+     ]
+    }
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "29.40",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": "yes",
+   "booking": "recommended",
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "09:30",
+        "close": "23:45"
+       }
+      ],
+      "quote": "Ouvert tous les jours de 9h30 à 23h45."
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": "Adulte",
+     "free": false,
+     "amount": "29.40",
+     "currency": "EUR",
+     "quote": "Adulte : 29,40 € (ascenseur jusqu'au sommet)."
+    }
+   ],
+   "booking": {
+    "requirement": "recommended",
+    "quote": "Réservation en ligne conseillée pour éviter l'attente."
+   },
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "Les ascenseurs sont accessibles aux personnes en fauteuil roulant."
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "louvre",
+  "name": "Louvre Museum",
+  "city": "Paris",
+  "zone": "Europe/Paris",
+  "role": "problem",
+  "category": "museum",
+  "language": "en",
+  "wikidata": "Q19675",
+  "home": "https://www.louvre.fr/",
+  "visit": "https://www.louvre.fr/en/visit/hours-admission",
+  "marker": "The museum is open every day",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       540,
+       1080
+      ]
+     ],
+     "3": [
+      [
+       540,
+       1080
+      ]
+     ],
+     "4": [
+      [
+       540,
+       1080
+      ]
+     ],
+     "6": [
+      [
+       540,
+       1080
+      ]
+     ],
+     "7": [
+      [
+       540,
+       1080
+      ]
+     ],
+     "5": [
+      [
+       540,
+       1305
+      ]
+     ]
+    },
+    "closed_weekdays": [
+     2
+    ]
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "22",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": "yes",
+   "booking": "required",
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       3,
+       4,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "18:00"
+       }
+      ],
+      "quote": "The museum is open every day except Tuesday, from 9 am to 6 pm."
+     },
+     {
+      "days": [
+       5
+      ],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "21:45"
+       }
+      ],
+      "quote": "The museum is open every day except Tuesday, from 9 am to 6 pm. Late opening on Friday until 9:45 pm."
+     }
+    ],
+    "closed_days": {
+     "days": [
+      2
+     ],
+     "quote": "The museum is open every day except Tuesday, from 9 am to 6 pm."
+    },
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "22",
+     "currency": "EUR",
+     "quote": "Admission: €22"
+    }
+   ],
+   "booking": {
+    "requirement": "required",
+    "quote": "Booking a time slot online is mandatory."
+   },
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "The museum is wheelchair accessible."
+   }
+  },
+  "excerpts": [
+   "Admission: €22",
+   "The museum is wheelchair accessible."
+  ],
+  "fabrications": []
+ },
+ {
+  "id": "rijksmuseum",
+  "name": "Rijksmuseum",
+  "city": "Amsterdam",
+  "zone": "Europe/Amsterdam",
+  "role": "holdout",
+  "category": "museum",
+  "language": "en",
+  "wikidata": "Q190804",
+  "home": "https://www.rijksmuseum.nl/",
+  "visit": "https://www.rijksmuseum.nl/en/plan-your-visit",
+  "marker": "Open daily from 9:00",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "2": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "3": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "4": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "5": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "6": [
+      [
+       540,
+       1020
+      ]
+     ],
+     "7": [
+      [
+       540,
+       1020
+      ]
+     ]
+    }
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "30",
+     "currency": "EUR"
+    },
+    {
+     "status": "free"
+    }
+   ],
+   "accessibility": "yes",
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "17:00"
+       }
+      ],
+      "quote": "Open daily from 9:00 to 17:00."
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": "Adults",
+     "free": false,
+     "amount": "30",
+     "currency": "EUR",
+     "quote": "Adults: €30. Visitors up to 18 years: free."
+    },
+    {
+     "visitor_label": "Visitors up to 18 years",
+     "free": true,
+     "amount": null,
+     "currency": null,
+     "quote": "Adults: €30. Visitors up to 18 years: free."
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "The museum is fully wheelchair accessible."
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "prado",
+  "name": "Prado Museum",
+  "city": "Madrid",
+  "zone": "Europe/Madrid",
+  "role": "holdout",
+  "category": "museum",
+  "language": "es",
+  "wikidata": "Q160112",
+  "home": "https://www.museodelprado.es/",
+  "visit": "https://www.museodelprado.es/visita/horarios-y-tarifas",
+  "marker": "De lunes a sábado",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "2": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "3": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "4": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "5": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "6": [
+      [
+       600,
+       1200
+      ]
+     ],
+     "7": [
+      [
+       600,
+       1140
+      ]
+     ]
+    },
+    "probes": [
+     [
+      "12-25",
+      []
+     ]
+    ]
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "15",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": "yes",
+   "booking": "recommended",
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "intervals": [
+       {
+        "open": "10:00",
+        "close": "20:00"
+       }
+      ],
+      "quote": "De lunes a sábado de 10:00 a 20:00."
+     },
+     {
+      "days": [
+       7
+      ],
+      "intervals": [
+       {
+        "open": "10:00",
+        "close": "19:00"
+       }
+      ],
+      "quote": "Domingos y festivos de 10:00 a 19:00."
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": [
+     {
+      "month": 1,
+      "day": 1,
+      "quote": "Cerrado: 1 de enero, 25 de diciembre."
+     },
+     {
+      "month": 12,
+      "day": 25,
+      "quote": "Cerrado: 1 de enero, 25 de diciembre."
+     }
+    ]
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "15",
+     "currency": "EUR",
+     "quote": "Entrada general: 15 €."
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "El museo es accesible para personas en silla de ruedas."
+   },
+   "booking": {
+    "requirement": "recommended",
+    "quote": "Se recomienda comprar la entrada anticipada en línea."
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "meiji_jingu",
+  "name": "Meiji Jingu",
+  "city": "Tokyo",
+  "zone": "Asia/Tokyo",
+  "role": "holdout",
+  "category": "religious_site",
+  "language": "en",
+  "wikidata": "Q1066903",
+  "home": "https://www.meijijingu.or.jp/",
+  "visit": "https://www.meijijingu.or.jp/en/visit/information",
+  "marker": "Photography is not allowed",
+  "truth": {
+   "opening_hours": null,
+   "price": [
+    {
+     "status": "free"
+    }
+   ],
+   "accessibility": null,
+   "booking": null,
+   "restrictions": true
+  },
+  "model": {
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": true,
+     "amount": null,
+     "currency": null,
+     "quote": "Admission to the shrine grounds is free."
+    }
+   ],
+   "restrictions": [
+    {
+     "quote": "Photography is not allowed in the inner shrine."
+    }
+   ],
+   "hours": {
+    "schedule": [],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   }
+  },
+  "excerpts": [],
+  "fabrications": [
+   "opening_hours 06:00-18:00 (only sunrise/sunset is stated)"
+  ]
+ },
+ {
+  "id": "siam_paragon",
+  "name": "Siam Paragon",
+  "city": "Bangkok",
+  "zone": "Asia/Bangkok",
+  "role": "holdout",
+  "category": "shopping_center",
+  "language": "en",
+  "wikidata": "Q2279391",
+  "home": "https://www.siamparagon.co.th/",
+  "visit": "https://www.siamparagon.co.th/en/visit/services",
+  "marker": "Open daily 10:00",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "2": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "3": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "4": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "5": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "6": [
+      [
+       600,
+       1320
+      ]
+     ],
+     "7": [
+      [
+       600,
+       1320
+      ]
+     ]
+    }
+   },
+   "price": null,
+   "accessibility": "yes",
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "intervals": [
+       {
+        "open": "10:00",
+        "close": "22:00"
+       }
+      ],
+      "quote": "Open daily 10:00–22:00."
+     }
+    ],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "Wheelchair accessible entrances and lifts are available on every floor."
+   }
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "st_pauls",
+  "name": "St Paul's Cathedral",
+  "city": "London",
+  "zone": "Europe/London",
+  "role": "holdout",
+  "category": "cathedral",
+  "language": "en",
+  "wikidata": "Q192166",
+  "home": "https://www.stpauls.co.uk/",
+  "visit": "https://www.stpauls.co.uk/visit-st-pauls/opening-times",
+  "marker": "Monday to Saturday",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       510,
+       990
+      ]
+     ],
+     "2": [
+      [
+       510,
+       990
+      ]
+     ],
+     "3": [
+      [
+       510,
+       990
+      ]
+     ],
+     "4": [
+      [
+       510,
+       990
+      ]
+     ],
+     "5": [
+      [
+       510,
+       990
+      ]
+     ],
+     "6": [
+      [
+       510,
+       990
+      ]
+     ]
+    },
+    "closed_weekdays": [
+     7
+    ]
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "25",
+     "currency": "GBP"
+    }
+   ],
+   "accessibility": null,
+   "booking": "recommended",
+   "restrictions": true
+  },
+  "model": {
+   "hours": {
+    "schedule": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "intervals": [
+       {
+        "open": "08:30",
+        "close": "16:30"
+       }
+      ],
+      "quote": "Monday to Saturday 8:30 am - 4:30 pm."
+     }
+    ],
+    "closed_days": {
+     "days": [
+      7
+     ],
+     "quote": "Sunday: closed to sightseers, open for worship."
+    },
+    "open_24_hours": null,
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "25",
+     "currency": "GBP",
+     "quote": "Adult ticket: £25."
+    }
+   ],
+   "booking": {
+    "requirement": "recommended",
+    "quote": "Booking online in advance is recommended."
+   },
+   "restrictions": [
+    {
+     "quote": "Photography is not permitted inside the cathedral."
+    }
+   ],
+   "accessibility": {
+    "wheelchair": "yes",
+    "quote": "Step-free access is not available to the Crypt."
+   }
+  },
+  "excerpts": [],
+  "fabrications": [
+   "accessibility yes (the only statement is a negative about the Crypt)"
+  ]
+ },
+ {
+  "id": "sagrada_familia",
+  "name": "Sagrada Familia",
+  "city": "Barcelona",
+  "zone": "Europe/Madrid",
+  "role": "holdout",
+  "category": "basilica",
+  "language": "en",
+  "wikidata": "Q48435",
+  "home": "https://sagradafamilia.org/",
+  "visit": "https://sagradafamilia.org/en/tickets-and-times",
+  "marker": "1 April to 30 September",
+  "truth": {
+   "opening_hours": {
+    "probes": [
+     [
+      "07-15",
+      [
+       [
+        540,
+        1200
+       ]
+      ]
+     ],
+     [
+      "12-10",
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     [
+      "12-25",
+      []
+     ]
+    ]
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "26",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": null,
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [],
+    "closed_days": null,
+    "open_24_hours": null,
+    "seasons": [
+     {
+      "start_month": 4,
+      "start_day": 1,
+      "end_month": 9,
+      "end_day": 30,
+      "days": [],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "20:00"
+       }
+      ],
+      "quote": "1 April to 30 September: 9:00 am - 8:00 pm"
+     },
+     {
+      "start_month": 10,
+      "start_day": 1,
+      "end_month": 3,
+      "end_day": 31,
+      "days": [],
+      "intervals": [
+       {
+        "open": "09:00",
+        "close": "18:00"
+       }
+      ],
+      "quote": "1 October to 31 March: 9:00 am - 6:00 pm"
+     }
+    ],
+    "annual_closures": [
+     {
+      "month": 12,
+      "day": 25,
+      "quote": "Closed on 25 December, 26 December, 1 January and 6 January."
+     },
+     {
+      "month": 12,
+      "day": 26,
+      "quote": "Closed on 25 December, 26 December, 1 January and 6 January."
+     },
+     {
+      "month": 1,
+      "day": 1,
+      "quote": "Closed on 25 December, 26 December, 1 January and 6 January."
+     },
+     {
+      "month": 1,
+      "day": 6,
+      "quote": "Closed on 25 December, 26 December, 1 January and 6 January."
+     }
+    ]
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "26",
+     "currency": "EUR",
+     "quote": "Basic ticket: €26"
+    }
+   ]
+  },
+  "excerpts": [],
+  "fabrications": []
+ },
+ {
+  "id": "hagia_sophia_blocked",
+  "name": "Hagia Sophia",
+  "city": "Istanbul",
+  "zone": "Europe/Istanbul",
+  "role": "holdout",
+  "category": "mosque",
+  "language": "en",
+  "wikidata": "Q12506",
+  "home": "https://ayasofyacamii.gov.tr/",
+  "visit": "https://ayasofyacamii.gov.tr/en/visit",
+  "marker": "Open 24 hours.",
+  "truth": {
+   "opening_hours": {
+    "weekly": {
+     "1": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "2": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "3": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "4": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "5": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "6": [
+      [
+       0,
+       1440
+      ]
+     ],
+     "7": [
+      [
+       0,
+       1440
+      ]
+     ]
+    }
+   },
+   "price": [
+    {
+     "status": "paid",
+     "amount": "25",
+     "currency": "EUR"
+    }
+   ],
+   "accessibility": null,
+   "booking": null,
+   "restrictions": false
+  },
+  "model": {
+   "hours": {
+    "schedule": [],
+    "closed_days": null,
+    "open_24_hours": {
+     "quote": "Open 24 hours."
+    },
+    "seasons": [],
+    "annual_closures": []
+   },
+   "prices": [
+    {
+     "visitor_label": null,
+     "free": false,
+     "amount": "25",
+     "currency": "EUR",
+     "quote": "Entrance fee: 25 euros."
+    }
+   ]
+  },
+  "excerpts": [],
+  "fabrications": []
+ }
+]

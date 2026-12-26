@@ -1,0 +1,722 @@
+{
+ "districts": [
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "3520",
+   "district_revision": "5411687",
+   "district_title": "Berlin/City West",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "3521",
+   "district_revision": "5394963",
+   "district_title": "Berlin/East",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "3522",
+   "district_revision": "5394967",
+   "district_title": "Berlin/East Central",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "3527",
+   "district_revision": "5394972",
+   "district_title": "Berlin/Mitte",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "3530",
+   "district_revision": "5394973",
+   "district_title": "Berlin/Reinickendorf and Spandau",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "14476",
+   "district_revision": "5408385",
+   "district_title": "Las Vegas/Henderson and East",
+   "parent_country": "US",
+   "parent_geonames_id": "5506956",
+   "parent_page_id": "19191",
+   "parent_title": "Las Vegas",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "15291",
+   "district_revision": "5391703",
+   "district_title": "Wellington/Lower Hutt",
+   "parent_country": "NZ",
+   "parent_geonames_id": "2179537",
+   "parent_page_id": "38792",
+   "parent_title": "Wellington",
+   "point_country_codes": [
+    "NZ"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18350",
+   "district_revision": "5407659",
+   "district_title": "Kuala Lumpur/East",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18351",
+   "district_revision": "5407657",
+   "district_title": "Kuala Lumpur/Botanical Garden",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18352",
+   "district_revision": "5407658",
+   "district_title": "Kuala Lumpur/Brickfields and Bangsar",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18353",
+   "district_revision": "5407667",
+   "district_title": "Kuala Lumpur/Old City Centre",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18354",
+   "district_revision": "5407671",
+   "district_title": "Kuala Lumpur/West",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18355",
+   "district_revision": "5407660",
+   "district_title": "Kuala Lumpur/Golden Triangle",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18356",
+   "district_revision": "5407662",
+   "district_title": "Kuala Lumpur/North",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18358",
+   "district_revision": "5407668",
+   "district_title": "Kuala Lumpur/South",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "18359",
+   "district_revision": "5407665",
+   "district_title": "Kuala Lumpur/North of City Centre",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "20295",
+   "district_revision": "5409764",
+   "district_title": "Los Angeles/West",
+   "parent_country": "US",
+   "parent_geonames_id": "5368361",
+   "parent_page_id": "20283",
+   "parent_title": "Los Angeles",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22141",
+   "district_revision": "5412751",
+   "district_title": "Mexico City/Centro",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22142",
+   "district_revision": "5412760",
+   "district_title": "Mexico City/Chapultepec",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22143",
+   "district_revision": "5411093",
+   "district_title": "Mexico City/Ciudad Satelite",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22145",
+   "district_revision": "5411094",
+   "district_title": "Mexico City/Condesa and Roma",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22146",
+   "district_revision": "5411095",
+   "district_title": "Mexico City/Coyoacán",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22147",
+   "district_revision": "5411097",
+   "district_title": "Mexico City/Del Valle",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22149",
+   "district_revision": "5227714",
+   "district_title": "Mexico City/La Villa de Guadalupe",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22151",
+   "district_revision": "5411107",
+   "district_title": "Mexico City/Polanco",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22153",
+   "district_revision": "5411110",
+   "district_title": "Mexico City/San Angel",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22154",
+   "district_revision": "5353681",
+   "district_title": "Mexico City/Santa Fe",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22156",
+   "district_revision": "5411112",
+   "district_title": "Mexico City/Tlalpan",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22158",
+   "district_revision": "5397974",
+   "district_title": "Mexico City/Xochimilco",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "22159",
+   "district_revision": "5411113",
+   "district_title": "Mexico City/Zona Rosa",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "25166",
+   "district_revision": "5408387",
+   "district_title": "Las Vegas/North Las Vegas",
+   "parent_country": "US",
+   "parent_geonames_id": "5506956",
+   "parent_page_id": "19191",
+   "parent_title": "Las Vegas",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "36219",
+   "district_revision": "5357291",
+   "district_title": "Tokyo/Akasaka",
+   "parent_country": "JP",
+   "parent_geonames_id": "1850147",
+   "parent_page_id": "36215",
+   "parent_title": "Tokyo",
+   "point_country_codes": [
+    "JP"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "36257",
+   "district_revision": "5360887",
+   "district_title": "Tokyo/Roppongi",
+   "parent_country": "JP",
+   "parent_geonames_id": "1850147",
+   "parent_page_id": "36215",
+   "parent_title": "Tokyo",
+   "point_country_codes": [
+    "JP"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "36264",
+   "district_revision": "5237496",
+   "district_title": "Tokyo/Shinbashi",
+   "parent_country": "JP",
+   "parent_geonames_id": "1850147",
+   "parent_page_id": "36215",
+   "parent_title": "Tokyo",
+   "point_country_codes": [
+    "JP"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "36266",
+   "district_revision": "5357311",
+   "district_title": "Tokyo/Shiodome",
+   "parent_country": "JP",
+   "parent_geonames_id": "1850147",
+   "parent_page_id": "36215",
+   "parent_title": "Tokyo",
+   "point_country_codes": [
+    "JP"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "37007",
+   "district_revision": "5402906",
+   "district_title": "Gold Coast/Tweed Heads",
+   "parent_country": "AU",
+   "parent_geonames_id": "2165087",
+   "parent_page_id": "12918",
+   "parent_title": "Gold Coast",
+   "point_country_codes": [
+    "AU"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "37317",
+   "district_revision": "5391711",
+   "district_title": "Wellington/Upper Hutt",
+   "parent_country": "NZ",
+   "parent_geonames_id": "2179537",
+   "parent_page_id": "38792",
+   "parent_title": "Wellington",
+   "point_country_codes": [
+    "NZ"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "156253",
+   "district_revision": "5396117",
+   "district_title": "Buenos Aires/Outskirts",
+   "parent_country": "AR",
+   "parent_geonames_id": "3435910",
+   "parent_page_id": "4989",
+   "parent_title": "Buenos Aires",
+   "point_country_codes": [
+    "AR"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "158250",
+   "district_revision": "5363654",
+   "district_title": "Buenos Aires/La Boca and Barracas",
+   "parent_country": "AR",
+   "parent_geonames_id": "3435910",
+   "parent_page_id": "4989",
+   "parent_title": "Buenos Aires",
+   "point_country_codes": [
+    "AR"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "158251",
+   "district_revision": "5396116",
+   "district_title": "Buenos Aires/Centro",
+   "parent_country": "AR",
+   "parent_geonames_id": "3435910",
+   "parent_page_id": "4989",
+   "parent_title": "Buenos Aires",
+   "point_country_codes": [
+    "AR"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "158252",
+   "district_revision": "5397279",
+   "district_title": "Buenos Aires/Palermo and Recoleta",
+   "parent_country": "AR",
+   "parent_geonames_id": "3435910",
+   "parent_page_id": "4989",
+   "parent_title": "Buenos Aires",
+   "point_country_codes": [
+    "AR"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "161901",
+   "district_revision": "5394974",
+   "district_title": "Berlin/Steglitz-Zehlendorf",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "161902",
+   "district_revision": "5394978",
+   "district_title": "Berlin/Tempelhof and Neukölln",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "161904",
+   "district_revision": "5394981",
+   "district_title": "Berlin/Treptow-Köpenick",
+   "parent_country": "DE",
+   "parent_geonames_id": "2950159",
+   "parent_page_id": "3512",
+   "parent_title": "Berlin",
+   "point_country_codes": [
+    "DE"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "166359",
+   "district_revision": "5408398",
+   "district_title": "Las Vegas/The Strip",
+   "parent_country": "US",
+   "parent_geonames_id": "5506956",
+   "parent_page_id": "19191",
+   "parent_title": "Las Vegas",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "166363",
+   "district_revision": "5408381",
+   "district_title": "Las Vegas/Downtown",
+   "parent_country": "US",
+   "parent_geonames_id": "5506956",
+   "parent_page_id": "19191",
+   "parent_title": "Las Vegas",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "166366",
+   "district_revision": "5408405",
+   "district_title": "Las Vegas/West of I-15",
+   "parent_country": "US",
+   "parent_geonames_id": "5506956",
+   "parent_page_id": "19191",
+   "parent_title": "Las Vegas",
+   "point_country_codes": [
+    "US"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "179454",
+   "district_revision": "4868825",
+   "district_title": "Kuala Lumpur/Diamond Triangle",
+   "parent_country": "MY",
+   "parent_geonames_id": "1735161",
+   "parent_page_id": "18348",
+   "parent_title": "Kuala Lumpur",
+   "point_country_codes": [
+    "MY"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "189742",
+   "district_revision": "5349496",
+   "district_title": "Canberra/Namadgi National Park",
+   "parent_country": "AU",
+   "parent_geonames_id": "2172517",
+   "parent_page_id": "5775",
+   "parent_title": "Canberra",
+   "point_country_codes": [
+    "AU"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "198678",
+   "district_revision": "5228265",
+   "district_title": "Mexico City/Magdalena Contreras",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "199403",
+   "district_revision": "5411100",
+   "district_title": "Mexico City/Iztapalapa",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "202579",
+   "district_revision": "5353678",
+   "district_title": "Mexico City/Milpa Alta",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "216190",
+   "district_revision": "5411088",
+   "district_title": "Mexico City/Azcapotzalco",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "220181",
+   "district_revision": "5383376",
+   "district_title": "Mexico City/Tláhuac",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  },
+  {
+   "basis": "exact_case_title_prefix_unique_accepted_settlement_with_point_country_agreement",
+   "district_page_id": "221501",
+   "district_revision": "5411098",
+   "district_title": "Mexico City/Iztacalco",
+   "parent_country": "MX",
+   "parent_geonames_id": "3530597",
+   "parent_page_id": "22140",
+   "parent_title": "Mexico City",
+   "point_country_codes": [
+    "MX"
+   ]
+  }
+ ],
+ "inventory_bytes": 847044608,
+ "rule": "(general, not per city). A district page D is admitted to settlement S only when ALL hold:   1. D has scope ``district``, no accepted parent, no parent candidates, no country conflict, and a title prefix P;   2. exactly one namespace-0 page has the exact (case-sensitive) title P, and it is a non-redirect settlement page with an      accepted direct GeoNames id and no country conflict (that page is S);   3. D's point-derived countries are non-empty and all equal S's corroborated country (so a same-named page in another      country cannot be the parent), and D's own country context, when present, equals that country. Anything else stays unadmitted. The overlay is a separate file; deleting it or setting ``TRAVELMIND_KNOWLEDGE_DISTRICT_OVERLAY=0`` restores the historical admission exactly.",
+ "version": "travelmind.district-parent-overlay/1"
+}
